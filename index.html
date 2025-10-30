@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Kirana Citraloka</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Comic Sans MS", "Comic Sans", cursive;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(180deg, #0A2A46 0%, #102f52 100%);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background-color: rgba(10, 42, 70, 0.95);
+      backdrop-filter: blur(5px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      z-index: 100;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+
+    header h1 {
+      font-size: 1.8em;
+      color: #8CBBFF;
+      text-shadow: 2px 2px #333;
+    }
+
+    header h1 span {
+      color: #fff;
+      font-weight: normal;
+    }
+
+    nav a {
+      color: #8CBBFF;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #90CAF9;
+      text-shadow: 0 0 10px #90CAF9;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 10% 80px 10%;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #8CBBFF;
+      object-fit: cover;
+      margin-bottom: 25px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .hero img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 20px #8CBBFF;
+    }
+
+    .hero h2 {
+      color: #8CBBFF;
+      font-size: 2.3em;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 750px;
+      margin: 0 auto 20px auto;
+      color: #e0e0e0;
+      line-height: 1.8;
+      font-size: 1.05em;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #8CBBFF;
+      color: #0A2A46;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+      box-shadow: 0 0 10px rgba(140,187,255,0.4);
+    }
+
+    .btn:hover {
+      background-color: #90CAF9;
+      box-shadow: 0 0 20px rgba(140,187,255,0.7);
+    }
+
+    section {
+      padding: 70px 10%;
+    }
+
+    section h2 {
+      color: #8CBBFF;
+      font-size: 1.9em;
+      margin-bottom: 30px;
+      text-align: center;
+      text-shadow: 1px 1px #333;
+    }
+
+    .section-card {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background-color: rgba(31, 60, 87, 0.9);
+      border-radius: 15px;
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 20px rgba(140,187,255,0.5);
+    }
+
+    .card h3 {
+      color: #8CBBFF;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    .card p, .card li {
+      color: #d8d8d8;
+      font-size: 1em;
+    }
+
+    .contact {
+      background: linear-gradient(135deg, #4C729E, #8CBBFF);
+      color: #fff;
+      text-align: center;
+      border-radius: 20px;
+      padding: 60px 20px;
+      box-shadow: 0 0 20px rgba(140,187,255,0.4);
+    }
+
+    .contact a {
+      color: #fff;
+      text-decoration: underline;
+      font-weight: bold;
+    }
+
+    .contact a:hover {
+      color: #0A2A46;
+      background-color: #8CBBFF;
+      padding: 2px 6px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+      border-top: 1px solid #204060;
+      color: #aaaaaa;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+      }
+      nav {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1><b>KC</b> <span>| Kirana Citraloka</span></h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#identitas">Identitas</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="hero">
+    <img src="kirana_citraloka.jpeg" alt="Foto Kirana Citraloka">
+    <h2>Hai! Aku Kirana Citraloka 🌼</h2>
+    <p><b>Pelajar di SMKN 2 Purwakarta</b> • <span style="color:#8CBBFF;">Jurusan PPLG 1</span></p>
+    <p>
+      Saya memilih jurusan PPLG karena tertarik dengan dunia teknologi yang terus berkembang dan penuh inovasi. 
+      Saya suka mempelajari cara kerja perangkat lunak dan bagaimana desain digital bisa membuat teknologi menjadi lebih menarik dan berguna.  
+      Website ini menjadi tempat saya berbagi identitas, pengalaman, dan perjalanan belajar saya di dunia IT.
+    </p>
+    <a href="#contact" class="btn">Hubungi Saya</a>
+  </section>
+
+  <section id="identitas">
+    <h2>Identitas 📋</h2>
+    <div class="section-card">
+      <div class="card">
+        <h3>Nama Lengkap</h3>
+        <p>Kirana Citraloka</p>
+      </div>
+      <div class="card">
+        <h3>Kelas</h3>
+        <p>PPLG 1</p>
+      </div>
+      <div class="card">
+        <h3>Sekolah</h3>
+        <p>SMK Negeri 2 Purwakarta</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Pengalaman 💡</h2>
+    <div class="section-card">
+      <div class="card">
+        <ul>
+          <li>Membuat Web Profil Sekolah (HTML & CSS)</li>
+          <li>Belajar Algoritma dan Logika Pemrograman</li>
+          <li>Anggota Ekstrakurikuler TIK</li>
+          <li>Anggota Jurnalistik Sekolah</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Kemampuan ⚙️</h2>
+    <div class="section-card">
+      <div class="card">
+        <ol>
+          <li>HTML & CSS</li>
+          <li>Microsoft Office</li>
+          <li>Problem Solving</li>
+          <li>Desain Digital Dasar</li>
+          <li>Fotografi</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Pendidikan 🧑🏻‍🎓</h2>
+    <div class="section-card">
+      <div class="card">
+        <h3>SDN 1 Bunder</h3>
+        <p><small>2016–2022</small></p>
+      </div>
+      <div class="card">
+        <h3>SMPN 8 Purwakarta</h3>
+        <p><small>2022–2025</small></p>
+      </div>
+      <div class="card">
+        <h3>SMKN 2 Purwakarta</h3>
+        <p><small>2025–2028</small></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Hubungi Saya 💌</h2>
+    <hr style="width: 60%; margin: 15px auto; border-color: #fff;">
+    <p>Silakan hubungi saya melalui berikut:</p>
+    <p><b>Email:</b> <a href="mailto:kirana.citraloka05@gmail.com">kirana.citraloka05@gmail.com</a></p>
+    <p><b>WhatsApp:</b> <a href="https://wa.me/message/CLBAT6GZACZ3D1" target="_blank">0812-3456-7890</a></p>
+    <p><b>GitHub:</b> <a href="#">github.com/kiranacitraloka59-cmyk/Kirana-Citraloka26</a></p>
+    <p style="margin-top: 20px; color: #0A2A46; font-weight: bold;">Terima kasih sudah berkunjung 🌸</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Kirana Citraloka | PPLG 1 | SMK Negeri 2 Purwakarta
+  </footer>
+
+</body>
+</html>
